@@ -1,0 +1,5 @@
+{
+  "name": " dialygrpah",
+  "description": "An application that enhances news articles by generating relevant images, extracting difficult vocabulary with translations, and providing synonyms and idioms using Gemini.",
+  "requestFramePermissions": []
+}
